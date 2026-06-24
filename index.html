@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>朱小月生日快乐</title>
+  <meta name="description" content="朱小月的花与晚风生日祝福网页。">
+  <link rel="preload" href="./assets/garden-cover.png" as="image">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <button class="music-btn" type="button" aria-label="生日音乐播放中">
+    <span></span>
+  </button>
+
+  <main>
+    <section class="cover" aria-label="生日祝福封面">
+      <img class="cover-image" data-config-img="coverImage" alt="花与晚风生日封面">
+      <div class="petals" data-petals aria-hidden="true"></div>
+      <div class="cover-copy">
+        <p class="eyebrow" data-config-text="dateText"></p>
+        <h1 data-config-text="name"></h1>
+        <p data-config-text="opening"></p>
+        <button class="open-letter" type="button">打开晚风里的祝福</button>
+      </div>
+    </section>
+
+    <section class="letter" aria-label="生日信">
+      <p class="eyebrow">A quiet letter</p>
+      <h2 data-config-text="letterTitle"></h2>
+      <p class="typed" data-typed></p>
+    </section>
+
+    <section class="pressed" aria-label="花园祝福卡">
+      <div class="pressed-head">
+        <p class="eyebrow">Garden notes</p>
+        <h2>把花、晚风和陪伴，放进这一页。</h2>
+      </div>
+      <div class="pressed-grid" data-gallery></div>
+    </section>
+
+    <section class="flower-lot" aria-label="生日花签">
+      <div class="wish-layer" data-wish-layer aria-hidden="true"></div>
+      <p class="eyebrow">Flower message</p>
+      <h2 data-config-text="finalTitle"></h2>
+      <button type="button" data-pick>抽一张生日花签</button>
+      <p class="picked" data-picked></p>
+    </section>
+  </main>
+
+  <script src="./config.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
