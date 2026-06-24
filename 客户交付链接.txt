@@ -1,0 +1,11 @@
+朱小月生日祝福网页
+
+长期链接：
+https://lzy2935875524-cyber.github.io/birthday-zxy-20260624-3108/
+
+二维码文件：
+qr-my-melody-official.png
+
+说明：
+这个链接将部署在 GitHub Pages，可长期访问。不要删除 GitHub 仓库，也不要关闭 Pages，否则链接会失效。
+二维码使用 Sanrio 官网可下载的 My Melody 壁纸素材做装饰。
